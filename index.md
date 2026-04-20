@@ -92,15 +92,15 @@ Madras**
 
 **Technical Skills**
 
-1. **Languages:** Python, SQL, JavaScript
+- **Languages:** Python, SQL, JavaScript
 
-2. **ML/DL Frameworks:** PyTorch, Scikit-Learn, Hugging Face
+- **ML/DL Frameworks:** PyTorch, Scikit-Learn, Hugging Face
 
-3. **Gen AI & Techniques:** LLMs, RAG, LoRA, Agentic AI, Deep RL, Anomaly Detection, Imbalanced Classification
+- **Gen AI & Techniques:** LLMs, RAG, LoRA, Agentic AI, Deep RL, Anomaly Detection, Imbalanced Classification
 
-4. **MLOps & Cloud:** Docker, AWS (Fargate, Lambda, S3, CDK), ChromaDB, CI/CD Concepts, Gradio
+- **MLOps & Cloud:** Docker, AWS (Fargate, Lambda, S3, CDK), ChromaDB, CI/CD Concepts, Gradio
 
-5. **Data Engineering:** Pandas, NumPy, Matplotlib, PostgreSQL, SQLite
+- **Data Engineering:** Pandas, NumPy, Matplotlib, PostgreSQL, SQLite
 
 **Education**
 
